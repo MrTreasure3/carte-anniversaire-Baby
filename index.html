@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Anniversaire Ma Baby 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles"></div>
+
+<div id="envelope-screen">
+  <p class="env-title">Une surprise t'attend ✨<br>Ouvre ton cadeau</p>
+  <div class="envelope-wrap" onclick="openCard()">
+    <div class="envelope-body">
+      <div class="envelope-flap"></div>
+      <div class="envelope-seal">💜</div>
+    </div>
+  </div>
+  <button class="open-btn" onclick="openCard()">Ouvre moi 🌸</button>
+  <p class="env-date">08 Mai 2026 · Pour toi</p>
+</div>
+
+<div id="card-screen">
+  <div class="card-header">
+    <p class="subtitle-top">✦ Le 08 Mai 2026 ✦</p>
+    <h1 class="main-title">Joyeux Anniversaire</h1>
+    <span class="age-badge">✨ Tes 26 Ans ✨</span>
+  </div>
+
+  <div class="floral-divider">✾ ✿ ✾</div>
+
+  <div class="letter-card">
+    <div class="salutation">Ma Baby,</div>
+    <div class="letter-body">
+      <p>Aujourd'hui, le monde a eu la chance de te voir entrer dans une nouvelle année — et moi, j'ai la chance encore plus grande de te compter dans ma vie. <strong>26 ans</strong>, et tu resplandis comme tu l'as toujours fait : avec intensité, avec grâce, avec cette force tranquille qui te rend si extraordinaire.</p>
+      <div class="quote-block">« Il y a des gens qu'on rencontre et qui changent quelque chose en toi, sans même le savoir. Tu es l'une d'elles. »</div>
+      <p>Tu n'es pas juste une présence dans ma vie — tu es une <em>lumière</em>. Une lumière que j'ai appris à reconnaître comme rare, à chérir comme précieuse. Les personnes comme toi n'existent pas en quantité dans ce monde, et je ne prends pas un seul instant de toi pour acquis.</p>
+      <p>Merci d'être qui tu es. Merci pour ta spontanéité, pour ton caractère, pour ces moments où tu ris et où tout autour de toi semble plus léger. Merci d'être une <strong>perle rare</strong> — parce que c'est exactement ce que tu es.</p>
+      <p>En ce jour qui t'appartient, je te souhaite tout ce que tu mérites : <em>de l'amour en abondance, de la santé, de la joie pure, et tout ce que ton cœur désire secrètement.</em> Que cette nouvelle année t'amène tout ce qui te fait rêver.</p>
+      <p>Je suis fier de toi. Je suis reconnaissant pour toi. Et je t'aime.</p>
+    </div>
+    <div class="signature">
+      <p class="signature-line">Avec tout mon amour</p>
+      <p class="signature-name">Trey Trey 💜</p>
+    </div>
+  </div>
+
+  <div class="floral-divider" style="margin-top:2.5rem;">✾ ✿ ✾</div>
+
+  <div class="gallery-section">
+    <p class="gallery-label">💜 Nos Souvenirs</p>
+    <div class="photo-grid" id="photoGrid"></div>
+  </div>
+
+  <div class="wishes-row">
+    <div class="wish-card"><span class="wish-icon">💜</span><p class="wish-text">Amour sans limites, toujours</p></div>
+    <div class="wish-card"><span class="wish-icon">✨</span><p class="wish-text">Que tes rêves se réalisent un à un</p></div>
+    <div class="wish-card"><span class="wish-icon">🌸</span><p class="wish-text">Santé, joie et tout le reste</p></div>
+  </div>
+
+  <div class="card-footer">
+    <p class="footer-date">08 Mai 2026 · 26 Printemps</p>
+    <p class="hearts-row">💜 🌸 💜 🌸 💜</p>
+  </div>
+</div>
+
+<div id="lightbox">
+  <div class="lb-inner">
+    <button id="lb-close" onclick="closeLightbox()">✕</button>
+    <button id="lb-prev" onclick="lbNav(-1)">‹</button>
+    <img id="lb-img" src="" alt="">
+    <button id="lb-next" onclick="lbNav(1)">›</button>
+    <div id="lb-counter">1 / 20</div>
+  </div>
+</div>
+
+<script src="photos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
